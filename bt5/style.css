@@ -1,0 +1,81 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: #f3f3f3;
+  padding: 40px;
+}
+
+.wrap{
+  display: flex;
+  justify-content: center;
+}
+
+.booking-card{
+  width: 340px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.booking-head{
+  background: #27f0ea;
+  padding: 18px 16px;
+  position: relative;
+  text-align: center;
+}
+
+.booking-head h2{
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hot{
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: red;
+  color: #fff;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+
+.booking-body{
+  padding: 18px 20px 22px;
+}
+
+.row{
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #555;
+}
+
+.row span{
+  color: #666;
+}
+
+.green{
+  color: #00b900;
+  font-weight: 700;
+}
+
+.btn-book{
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px 0;
+  border: none;
+  border-radius: 30px;
+  background: #00d8ff;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
